@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WOMAN WEAR</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f1f3f6;
+}
+
+/* HEADER */
+
+.header{
+background:#2874f0;
+padding:10px;
+color:white;
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.offer-text a{
+position:relative;
+z-index:10;
+}
+.logo{
+font-size:20px;
+font-weight:bold;
+}
+
+.icons span{
+margin-left:10px;
+cursor:pointer;
+}
+.searchbox{
+margin-top:10px;
+}
+
+.searchbox input{
+width:100%;
+padding:10px;
+border:none;
+border-radius:8px;
+outline:none;
+}
+.categories{
+display:flex;
+justify-content:space-around;
+background:white;
+padding:12px 5px;
+margin-top:8px;
+}
+
+.cat{
+text-align:center;
+font-size:13px;
+cursor:pointer;
+transition:.3s;
+}
+
+.cat:hover{
+transform:translateY(-5px);
+}
+
+.emoji{
+font-size:30px;
+margin-bottom:5px;
+}
+.sale{
+background:white;
+margin-top:10px;
+padding:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.timer{
+color:#2874f0;
+font-weight:bold;
+}
+.brand-container{
+overflow:hidden;
+background:white;
+padding:20px 0;
+margin-top:10px;
+}
+
+.brand-track{
+display:flex;
+gap:20px;
+width:max-content;
+animation:scrollBrands 18s linear infinite;
+}
+
+@keyframes scrollBrands{
+0%{transform:translateX(0);}
+100%{transform:translateX(-50%);}
+}
+
+.brand-box{
+min-width:140px;
+height:80px;
+background:white;
+border-radius:8px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+font-size:18px;
+color:#333;
+border:2px solid #eee;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.brand-box:hover{
+transform:scale(1.08);
+background:#2874f0;
+color:white;
+}
+.offer-section{
+padding:20px;
+}
+
+.offer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+.offer-card{
+background:linear-gradient(180deg,#8a2be2,#6b34dd);
+border-radius:8px;
+overflow:hidden;
+color:white;
+text-align:center;
+position:relative;
+transition:transform .3s ease;
+}
+
+.offer-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.offer-text{
+padding:10px;
+}
+
+.offer-text span{
+display:inline-block;
+margin-top:5px;
+background:white;
+color:#6b34dd;
+padding:4px 10px;
+border-radius:20px;
+font-size:12px;
+}
+.shop-now{
+display:inline-block;
+margin-top:5px;
+background:white;
+color:#6b34dd;
+padding:4px 10px;
+border-radius:20px;
+font-size:12px;
+text-decoration:none;
+}
+
+/* optional hover */
+.shop-now:hover{
+background:#eee;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<div class="topbar">
+<div class="logo">RNCS</div>
+<div class="icons">
+<span>🔔</span>
+<span>🛒</span>
+</div>
+</div>
+
+<div class="searchbox">
+<input type="text" placeholder="Search for brands or products">
+</div>
+</div>
+
+<div class="categories"> 
+<div class="cat"><div class="emoji">🛍️</div><div>Casual Wear</div></div>
+<div class="cat"><div class="emoji">👗</div><div>Party Wear</div></div>
+<div class="cat"><div class="emoji">👔</div><div>Formal</div></div>
+<div class="cat"><div class="emoji">🥻</div><div>Ethnic Wear</div></div>
+<div class="cat"><div class="emoji">🌙</div><div>Night Wear</div></div>
+</div>
+
+<div class="sale">
+<div>Sale ends in</div>
+<div class="timer">
+<span id="hours">00</span> :
+<span id="minutes">00</span> :
+<span id="seconds">00</span>
+</div>
+</div>
+
+
+
+<div class="brand-container">
+<div class="brand-track">
+
+<div class="brand-box">ZARA</div>
+<div class="brand-box">H&M</div>
+<div class="brand-box">LEVI'S</div>
+<div class="brand-box">NIKE</div>
+<div class="brand-box">ADIDAS</div>
+<div class="brand-box">PUMA</div>
+<div class="brand-box">GUCCI</div>
+<div class="brand-box">PRADA</div>
+
+<div class="brand-box">ZARA</div>
+<div class="brand-box">H&M</div>
+<div class="brand-box">LEVI'S</div>
+<div class="brand-box">NIKE</div>
+<div class="brand-box">ADIDAS</div>
+<div class="brand-box">PUMA</div>
+<div class="brand-box">GUCCI</div>
+<div class="brand-box">PRADA</div>
+
+</div>
+</div>
+
+<!-- OFFER CARDS -->
+
+<div class="offer-section">
+<div class="offer-grid">
+
+<div class="offer-card">
+<img src="https://www.westside.com/cdn/shop/articles/eid_ethnic_wear_for_women.jpg?v=1650963225">
+<div class="offer-text">
+<p>Ethnic Wear</p>
+<h3>50-80% OFF</h3>
+<a href="ethnicwear.html" class="shop-now">Shop Now</a>
+</div>
+</div>
+
+<div class="offer-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Iy4CeXkcAHy8kxRJOmY--_wbvUdNbnaVaA&s">
+
+<div class="offer-text">
+<p>Casual Wear</p>
+<h3>40-80% OFF</h3>
+
+<a href="casualwear.html" class="shop-now">Shop Now</a>
+
+</div>
+</div>
+
+<div class="offer-card">
+<img src="https://imgmediagumlet.lbb.in/media/2019/05/5cdeb06a73730b3ab9d43556_1558098026831.jpg?w=1200&h=628&fill=blur&fit=fill">
+<div class="offer-text">
+<p>Formal Wear</p>
+<h3>30-70% OFF</h3>
+<a href="formal.html" class="shop-now">Shop Now</a>
+</div>
+</div>
+
+<div class="offer-card">
+<img src="https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301053185ECRU_1_800x.jpg?v=1772126106">
+<div class="offer-text">
+<p>Western Wear</p>
+<h3>40-80% OFF</h3>
+<a href="western.html" class="shop-now">Shop Now</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+
+const cards = document.querySelectorAll(".offer-card");
+
+cards.forEach(card=>{
+
+card.addEventListener("mousemove", e => {
+
+if(e.target.tagName === "A") return; 
+
+const rect = card.getBoundingClientRect();
+const x = e.clientX - rect.left - rect.width/2;
+const y = e.clientY - rect.top - rect.height/2;
+
+card.style.transform = `translate(${x/10}px, ${y/10}px) scale(1.05)`;
+
+});
+
+card.addEventListener("mouseleave", ()=>{
+card.style.transform = "translate(0,0)";
+});
+
+});
+
+</script>
+
+</body>
+</html>

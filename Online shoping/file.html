@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fashion Store</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+.page-content{
+flex:1;
+}
+
+
+nav {
+  background: #f8f8f8; 
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #070707;       
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  color: #070808;      
+  transform: scale(1.05);
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:white;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo img{
+height:200px;       
+width:auto;         
+object-fit:contain;
+cursor:pointer;
+}
+
+.logo{
+display:flex;
+align-items:center;
+}
+
+.menu{
+display:flex;
+gap:20px;
+}
+
+.menu a{
+text-decoration:none;
+color:black;
+font-weight:500;
+}
+
+.search input{
+padding:8px 15px;
+border-radius:20px;
+border:1px solid #ccc;
+}
+
+.cart{
+font-weight:bold;
+color:red;
+}
+
+
+.hero{
+position:relative;
+width:100%;
+height:400px;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+display:none;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:fill;   
+background:black;
+}
+
+.active{
+display:block;
+}
+
+.prev,.next{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:rgba(0,0,0,0.5);
+color:white;
+border:none;
+font-size:20px;
+padding:10px;
+cursor:pointer;
+}
+
+.prev{ left:10px;}
+.next{ right:10px;}
+
+
+
+.offer{
+text-align:center;
+font-size:28px;
+font-weight:bold;
+background:white;
+padding:25px;
+}
+
+
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+width:220px;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+padding:10px;
+border:none;
+background:black;
+color:white;
+margin-top:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#444;
+}
+
+
+.sponsor-section{
+background:#f7f7f7;
+padding:50px 0;
+text-align:center;
+}
+
+.sponsor-title{
+font-size:32px;
+font-weight:bold;
+margin-bottom:30px;
+}
+
+.sponsor-slider{
+position:relative;
+width:85%;
+margin:auto;
+overflow:hidden;
+}
+
+.sponsor-slide{
+display:none;
+}
+
+.activeSponsor{
+display:block;
+}
+
+.sponsor-box{
+display:flex;
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.sponsor-img{
+width:60%;
+}
+
+.sponsor-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.sponsor-info{
+width:40%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#f3f3f3;
+padding:30px;
+}
+
+.brand{
+background:#2f4253;
+color:white;
+padding:10px 40px;
+font-size:28px;
+margin-bottom:20px;
+}
+
+.discount{
+font-size:30px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.shop-btn{
+background:black;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.sprev,.snext{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:black;
+color:white;
+border:none;
+font-size:20px;
+padding:10px;
+cursor:pointer;
+}
+
+.sprev{ left:0;}
+.snext{ right:0;}
+
+
+
+footer{
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page-content">
+
+
+<div class="navbar">
+<div class="logo">
+    <img src="web.online.png">
+</div>
+
+<nav>
+<a href="2.html">WOMEN</a>
+<a href="jewellery.html">JEWELLERY</a>
+<a href="foothwear.html">FOOTWEAR</a>
+<a href="beauty.html">BEAUTY</a>
+<a href="addtocard.html">cart</a>
+</nav>
+<div class="cart">
+Cart: <span id="cartCount">0</span>
+</div>
+</div>
+
+
+<div class="hero">
+
+<div class="slide active">
+<img src="https://cdn.gyftr.com/blog/wp-content/uploads/2025/12/02085407/6-Blog.png">
+</div>
+
+<div class="slide">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfcb_RJIXnNnswIiNjwYDDn5fBBLyODV7XsQ&s">
+</div>
+
+<div class="slide">
+<img src="https://png.pngtree.com/png-clipart/20220315/original/pngtree-cartoon-e-commerce-online-shopping-illustration-png-image_7452450.png">
+</div>
+
+<button class="prev" onclick="prevSlide()">❮</button>
+<button class="next" onclick="nextSlide()">❯</button>
+
+</div>
+
+<div class="offer">
+UP TO 10% INSTANT DISCOUNT
+</div>
+
+
+<div class="sponsor-section">
+
+<div class="sponsor-title">Sponsor's Spotlight</div>
+
+<div class="sponsor-slider">
+
+<div class="sponsor-slide activeSponsor">
+<div class="sponsor-box">
+<div class="sponsor-img">
+<img src="Screenshot 2026-03-17 083138.png">
+</div>
+<div class="sponsor-info">
+<div class="brand">SVARAA</div>
+<div class="discount">MIN. 70% OFF</div>
+<a href="2.html">SHOP NOW</a>
+<button class="shop-btn" href="2.html">SHOP NOW</button>
+</div>
+</div>
+</div>
+
+<div class="sponsor-slide">
+<div class="sponsor-box">
+<div class="sponsor-img">
+<img src="Screenshot 2026-03-17 083447.png">
+</div>
+<div class="sponsor-info">
+<div class="brand">FASHION HUB</div>
+<div class="discount">FLAT 60% OFF</div>
+<a href="2.html">SHOP NOW</a>
+<button  href="2.html">SHOP NOW</button>
+</div>
+</div>
+</div>
+
+<button class="sprev" onclick="prevSponsor()">❮</button>
+<button class="snext" onclick="nextSponsor()">❯</button>
+
+</div>
+</div>
+
+</div>
+
+<footer>
+Fashion Store © 2026
+</footer>
+
+<script>
+
+let slides=document.querySelectorAll(".slide")
+let index=0
+
+function showSlide(i){
+slides.forEach(s=>s.classList.remove("active"))
+slides[i].classList.add("active")
+}
+
+function nextSlide(){
+index++
+if(index>=slides.length) index=0
+showSlide(index)
+}
+
+function prevSlide(){
+index--
+if(index<0) index=slides.length-1
+showSlide(index)
+}
+
+setInterval(nextSlide,4000)
+
+
+let cart=0
+function addCart(){
+cart++
+document.getElementById("cartCount").innerText=cart
+}
+
+let sponsorSlides=document.querySelectorAll(".sponsor-slide")
+let sponsorIndex=0
+
+function showSponsor(i){
+sponsorSlides.forEach(s=>s.classList.remove("activeSponsor"))
+sponsorSlides[i].classList.add("activeSponsor")
+}
+
+function nextSponsor(){
+sponsorIndex++
+if(sponsorIndex>=sponsorSlides.length) sponsorIndex=0
+showSponsor(sponsorIndex)
+}
+
+function prevSponsor(){
+sponsorIndex--
+if(sponsorIndex<0) sponsorIndex=sponsorSlides.length-1
+showSponsor(sponsorIndex)
+}
+
+setInterval(nextSponsor,5000)
+
+</script>
+
+</body>
+</html>

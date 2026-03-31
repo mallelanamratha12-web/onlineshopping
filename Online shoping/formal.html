@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Formal Wear Shop</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f1f3f6;
+}
+
+
+
+.header{
+background:#2c3e50;
+color:white;
+padding:15px;
+font-size:22px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+
+.main{
+display:flex;
+}
+
+
+
+.sidebar{
+width:260px;
+background:white;
+padding:20px;
+border-right:1px solid #ddd;
+height:100vh;
+}
+
+.filter{
+margin-bottom:20px;
+}
+
+.filter h4{
+margin:10px 0;
+}
+
+.filter select{
+width:100%;
+padding:8px;
+}
+
+
+
+.content{
+flex:1;
+padding:20px;
+}
+
+
+.sort{
+background:white;
+padding:15px;
+margin-bottom:20px;
+font-size:14px;
+}
+
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+
+
+.card{
+background:white;
+padding:10px;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+.card:hover{
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.brand{
+font-weight:bold;
+margin-top:5px;
+}
+
+.title{
+font-size:14px;
+color:#555;
+}
+
+.price{
+color:#000;
+font-weight:bold;
+}
+
+.old{
+text-decoration:line-through;
+color:gray;
+font-size:13px;
+margin-left:5px;
+}
+
+.off{
+color:green;
+font-size:13px;
+margin-left:5px;
+}
+
+.buy{
+display:block;             
+width:100%;
+text-align:center;
+background:#361c60;
+color:white;
+padding:10px;
+margin-top:10px;
+text-decoration:none;
+border-radius:4px;
+box-sizing:border-box;
+}
+
+.buy:hover{
+background:#1abc9c;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<div>Formal Wear Online Store</div>
+
+<div>
+<span style="margin-right:15px; cursor:pointer;">🔔</span>
+<span style="cursor:pointer;">🛒</span>
+</div>
+
+</div>
+
+<div class="main">
+
+
+
+<div class="sidebar">
+
+<h3>Filters</h3>
+
+<div class="filter">
+<select onchange="goToSection(this.value)">
+<option value="">Select Category</option>
+<option value="shirt">Formal Shirts</option>
+<option value="trouser">Trousers</option>
+<option value="blazer">Blazers</option>
+<option value="suit">Suits</option>
+</select>
+</div>
+
+<div class="filter">
+<h4>SIZE</h4>
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+</select>
+</div>
+
+</div>
+
+<div class="content">
+
+
+<div class="sort" id="shirt">
+<b>FORMAL SHIRTS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQANS1fesY9ZFUqKvr2TTeGU2Ap4xsRIdf6qA&s">
+<div class="brand">Peter England</div>
+<div class="title">Women Slim Fit Formal Shirt</div>
+<div>
+<span class="price">₹799</span>
+<span class="old">₹1299</span>
+<span class="off">38% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://shop.westside.com/_next/image?url=https%3A%2F%2Fcdn.shopify.com%2Fs%2Ffiles%2F1%2F0266%2F6276%2F4597%2Ffiles%2F301045231BROWN_1.jpg%3Fv%3D1765475990&w=2048&q=75">
+<div class="brand">Arrow</div>
+<div class="title">Women Solid Formal Shirt</div>
+<div>
+<span class="price">₹899</span>
+<span class="old">₹1499</span>
+<span class="off">40% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDwMKNz_3sbBi0IO4lLVHMdwdW3vVeyybkYA&s">
+<div class="brand">Van Heusen</div>
+<div class="title">Women Regular Fit Shirt</div>
+<div>
+<span class="price">₹999</span>
+<span class="old">₹1699</span>
+<span class="off">41% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5LzOEOGOIoCxhQrTTCRFg2r4RjyXJU1hrtA&s">
+<div class="brand">Louis Philippe</div>
+<div class="title">Premium Formal Shirt</div>
+<div>
+<span class="price">₹1199</span>
+<span class="old">₹1999</span>
+<span class="off">40% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+
+
+
+<div class="sort" id="trouser">
+<b>FORMAL TROUSERS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/25773276/2023/11/6/092c4232-456a-4521-aff5-9a77ee8d12281699245114760SASSAFRASworklyfWomenBlackHigh-RiseTrousers1.jpg">
+<div class="brand">Allen Solly</div>
+<div class="title">Women Slim Fit Formal Trousers</div>
+<div>
+<span class="price">₹1199</span>
+<span class="old">₹1899</span>
+<span class="off">36% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHhisGkkBuwSSIi5eCTdHHOPkX3LS1E-g8cQ&s">
+<div class="brand">Raymond Women</div>
+<div class="title">Classic Fit Formal Pants</div>
+<div>
+<span class="price">₹1399</span>
+<span class="old">₹2099</span>
+<span class="off">33% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://ae01.alicdn.com/kf/Sf78cf3a4d7634f489d939798fb146f1bg.jpg">
+<div class="brand">Allen Solly</div>
+<div class="title">Women Slim Fit Formal Trousers</div>
+<div>
+<span class="price">₹1199</span>
+<span class="old">₹1899</span>
+<span class="off">36% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://img.drz.lazcdn.com/static/np/p/2e6bff6037e2aadfeb8d27ce31fe8ff3.jpg_720x720q80.jpg">
+<div class="brand">Kotty </div>
+<div class="title">Women Fit Formal Trousers</div>
+<div>
+<span class="price">₹1199</span>
+<span class="old">₹1899</span>
+<span class="off">36% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+<div class="sort" id="blazer">
+<b>BLAZERS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://5.imimg.com/data5/SELLER/Default/2021/4/KL/MT/XH/57926816/women-blazer-500x500.jpg">
+<div class="brand">Blackberrys</div>
+<div class="title">Women Formal Blazer</div>
+<div>
+<span class="price">₹2999</span>
+<span class="old">₹4999</span>
+<span class="off">40% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://images-cdn.ubuy.co.in/65d38b0f6e04ee06892c932a-luvamia-womens-business-casual-blazer.jpg">
+<div class="brand">Louis Philippe</div>
+<div class="title">Slim Fit Blazer</div>
+<div>
+<span class="price">₹3499</span>
+<span class="old">₹5999</span>
+<span class="off">42% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://www.veromoda.in/cdn/shop/files/106724101_g0.jpg?v=1745656877&width=2048">
+<div class="brand">TipTop Trends</div>
+<div class="title">Women Solid Regular Fit</div>
+<div>
+<span class="price">₹3499</span>
+<span class="old">₹5999</span>
+<span class="off">42% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://image-cdn.ubuy.com/sopiago-casual-blazers-for-women-long/400_400_100/66e3fe9fb9d0757ed94f374c.jpg">
+<div class="brand">H&M Blazer</div>
+<div class="title">Casual Blazer</div>
+<div>
+<span class="price">₹3499</span>
+<span class="old">₹5999</span>
+<span class="off">42% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+<div class="sort" id="suit">
+<b>FORMAL SUITS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://entrepower.in/cdn/shop/files/IMG_2590.jpg?v=1706706014">
+<div class="brand">Raymond</div>
+<div class="title">Piece Formal Suit</div>
+<div>
+<span class="price">₹4999</span>
+<span class="old">₹7999</span>
+<span class="off">37% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://d1fufvy4xao6k9.cloudfront.net/images/blog/posts/2019/11/st_ss19_suit1.jpg">
+<div class="brand">Van Heusen</div>
+<div class="title">Premium Business Suit</div>
+<div>
+<span class="price">₹5499</span>
+<span class="old">₹8999</span>
+<span class="off">39% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://www.beatnik.in/cdn/shop/files/WSU2022002_TealGreen_6.jpg?v=1756212141">
+<div class="brand">Dlanxa</div>
+<div class="title">Relaxed Fit Blazer</div>
+<div>
+<span class="price">₹5499</span>
+<span class="old">₹8999</span>
+<span class="off">39% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://img.ltwebstatic.com/v4/j/pi/2025/09/13/e6/1757754033776af0dd85460ee7f2737a5073ea79f2_thumbnail_405x552.jpg">
+<div class="brand">Cottinfab</div>
+<div class="title">Two-Piece Formal Suit</div>
+<div>
+<span class="price">₹5499</span>
+<span class="old">₹8999</span>
+<span class="off">39% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div>
+<a href="2.html" class="btn">Continue Shopping</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<script>
+function goToSection(section){
+if(section){
+document.getElementById(section).scrollIntoView({behavior:"smooth"});
+}
+}
+</script>
+
+</body>
+</html>

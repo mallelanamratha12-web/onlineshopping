@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beauty Shop</title>
+
+<style>
+body{
+  font-family:Arial;
+  margin:0;
+  background:#f1f3f6;
+}
+
+.header{
+  background:#ff6f91;
+  color:white;
+  padding:15px;
+  font-size:22px;
+  font-weight:bold;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.main{
+  display:flex;
+}
+
+.sidebar{
+  width:260px;
+  background:white;
+  padding:20px;
+  border-right:1px solid #ddd;
+  height:100vh;
+}
+
+.filter select{
+  width:100%;
+  padding:8px;
+}
+
+.content{
+  flex:1;
+  padding:20px;
+}
+
+.sort{
+  background:white;
+  padding:25px;
+  margin-top:25px;
+  margin-bottom:25px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:10px;
+  border:1px solid #ddd;
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.brand{
+  font-weight:bold;
+  margin-top:5px;
+}
+
+.title{
+  font-size:14px;
+  color:#555;
+}
+
+.price{
+  font-weight:bold;
+}
+
+.old{
+  text-decoration:line-through;
+  color:gray;
+  font-size:13px;
+  margin-left:5px;
+}
+
+.off{
+  color:green;
+  font-size:13px;
+  margin-left:5px;
+}
+
+.buy{
+display:block;             
+width:100%;
+text-align:center;
+background:#b76e79;
+color:white;
+padding:10px;
+margin-top:10px;
+text-decoration:none;
+border-radius:4px;
+box-sizing:border-box;
+}
+
+
+.cart{
+  background:white;
+  margin:20px;
+  padding:20px;
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid #ddd;
+  padding:8px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div>Beauty Products Store</div>
+  <div>🛒 Cart: <span id="cartCount">0</span></div>
+</div>
+
+<div class="main">
+
+  <div class="sidebar">
+    <h3>Filters</h3>
+    <select onchange="goToSection(this.value)">
+      <option value="">Select Category</option>
+      <option value="lipstick">Lipstick</option>
+      <option value="skincare">Skincare</option>
+      <option value="perfume">Perfume</option>
+      <option value="makeup">Makeup Kits</option>
+    </select>
+  </div>
+
+  <div class="content">
+
+    <!-- LIPSTICK -->
+    <div class="sort" id="lipstick"><b>LIPSTICKS</b></div>
+    <div class="products">
+      <div class="card">
+        <img src="https://cdn0.weddingwire.in/article/7569/3_2/960/jpg/59657-lakme-9-to-5-lipstick-shades-with-price-lakmeindia-lead-image-1.jpeg">
+        <div class="brand">Lakme</div>
+        <div class="title">Matte Lipstick</div>
+        <span class="price">₹499</span>
+   <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Lakme Lipstick',499)">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpGnzw7Po8RUDw4ryHMKHSo4rRoGdzJelSxg&s">
+        <div class="brand">Maybelline</div>
+        <div class="title">Super Stay Lipstick</div>
+        <span class="price">₹599</span>
+       <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Maybelline Lipstick',599)">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/AUGUST/6/icvkStBG_570a999674e24eefbf645c9155ea89e2.jpg">
+        <div class="brand">MAC</div>
+        <div class="title">Premium Matte Lipstick</div>
+        <span class="price">₹299</span>
+      <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('MAC Lipstick',299)">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images-static.nykaa.com/media/catalog/product/0/c/0c5942dNYKAC00002142_1.jpg">
+        <div class="brand">Nykaa</div>
+        <div class="title">Liquid Lipstick</div>
+        <span class="price">₹399</span>
+    <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Nykaa Lipstick',399)">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- SKINCARE -->
+    <div class="sort" id="skincare"><b>SKINCARE</b></div>
+    <div class="products">
+      <div class="card">
+        <img src="https://i0.wp.com/byalicexo.com/wp-content/uploads/2024/04/nivea-soft-cream-best-body-cream-body-lotion-hydrating-skincare-skincare-skincare-routine-beauty-morning-skincare-evening-skincare-nivea-byalicexo.jpg?resize=1024%2C650&ssl=1">
+        <div class="brand">Nivea</div>
+        <div class="title">Moisturizing Cream</div>
+        <span class="price">₹299</span>
+        <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Nivea Cream',299)">Add to cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images-static.nykaa.com/media/catalog/product/9/e/9e75022MAMAE00001113.jpg">
+        <div class="brand">Mamaearth</div>
+        <div class="title">Vitamin C Face Wash</div>
+        <span class="price">₹349</span>
+   <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Mamaearth Facewash',349)">Add to cart</button>
+      </div>
+      <div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB8-l-CNaZx2eHmrUGqvr2mOugMbee-qu30w&s">
+<div class="brand">Lotus</div>
+<div class="title">Herbal Sunscreen</div>
+<div>
+<span class="price">₹399</span>
+<span class="old">₹599</span>
+<span class="off">33% off</span>
+</div>
+<button class="buy">Buy Now</button>
+<button class="buy">Add to cart</button>
+</div>
+
+      <div class="card">
+        <img src="https://bazaar5.com/image/cache/catalog/pro/product/apiData/b013uwbuoy-biotique-fresh-neem-pimple-control-face-wash-ayurvedic-and-organically-pure-prevents-pimples-100-botanical-extracts-suitable-for-all-skin-types-150ml-0-1000x1000.jpg">
+        <div class="brand">Biotique</div>
+        <div class="title">Face Glow Serum</div>
+        <div>
+          <span class="price">₹449</span>
+          <span class="old">₹699</span>
+          <span class="off">36% off</span>
+        </div>
+        <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Biotique Face Glow Serum',449)">Add to cart</button>
+      </div>
+    </div>
+
+    <div class="sort" id="perfume"><b>PERFUMES</b></div>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f">
+        <div class="brand">Chanel</div>
+        <div class="title">Luxury Perfume</div>
+        <span class="price">₹2999</span>
+     <a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Chanel Perfume',2999)">Add to cart</button>
+      </div>
+      <div class="card">
+<img src="https://rukmini1.flixcart.com/image/1500/1500/perfume/p/c/5/eau-de-parfum-versace-100-woman-original-imadn7pfhq7huuhh.jpeg?q=70">
+<div class="brand">Versace</div>
+<div class="title">Classic Fragrance</div>
+<span class="price">₹3199</span>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy" onclick="addToCart('Versace Perfume',3199)">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://images-static.nykaa.com/media/catalog/product/2/8/28bad63GUCCI00000036_5.jpg?tr=w-500">
+<div class="brand">Gucci</div>
+<div class="title">Elegant Perfume</div>
+<div>
+<span class="price">₹2799</span>
+<span class="old">₹3599</span>
+<span class="off">22% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://whitelabel.dior.com/dw/image/v2/BJSW_PRD/on/demandware.static/-/Sites-dior_id-Library/default/dw3bf058ab/Launch/2024/summer-in-dior/SummerAnim_Mood_MD-BB_1850x2000.jpg?sw=768&sfrm=jpg">
+<div class="brand">Dior</div>
+<div class="title">Premium Fragrance</div>
+<div>
+<span class="price">₹3499</span>
+<span class="old">₹4599</span>
+<span class="off">24% off</span>
+
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+      
+    </div>
+
+    
+    <div class="sort" id="makeup"><b>MAKEUP KITS</b></div>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+        <div class="brand">Lakme</div>
+        <div class="title">Complete Makeup Kit</div>
+        <span class="price">₹1499</span>
+<a class="buy" href="buynow.html">Buy Now</a>
+        <button class="buy" onclick="addToCart('Lakme Makeup Kit',1499)">Add to cart</button>
+      </div>
+      <div class="card">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+<div class="brand">Maybelline</div>
+<div class="title">Professional Makeup Kit</div>
+<span class="price">₹1899</span>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy" onclick="addToCart('Maybelline Makeup Kit',1899)">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796">
+<div class="brand">Nykaa</div>
+<div class="title">Beauty Essentials Kit</div>
+<div>
+<span class="price">₹1299</span>
+<span class="old">₹1699</span>
+<span class="off">23% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://i.pinimg.com/564x/36/e0/37/36e037a6152bc1998da59d2ff408d7c6.jpg">
+<div class="brand">MAC</div>
+<div class="title">Premium Makeup Kit</div>
+<div>
+<span class="price">₹2999</span>
+<span class="old">₹3799</span>
+<span class="off">21% off</span>
+</div>
+<a class="buy" href="buynow.html">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+  
+    </div>
+
+  </div>
+</div>
+
+<div class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: ₹<span id="total">0</span></h3>
+</div>
+
+<div>
+  <a href="file-2.html">Continue Shopping</a>
+</div>
+
+<script>
+function goToSection(section){
+  if(section){
+    document.getElementById(section).scrollIntoView({behavior:"smooth"});
+  }
+}
+
+let cart=[];
+let total=0;
+
+function addToCart(name,price){
+  cart.push({name,price});
+  displayCart();
+}
+
+function displayCart(){
+  let cartItems=document.getElementById("cartItems");
+  cartItems.innerHTML="";
+  total=0;
+
+  cart.forEach(item=>{
+    cartItems.innerHTML+=`
+      <div class="cart-item">
+        <span>${item.name}</span>
+        <span>₹${item.price}</span>
+      </div>
+    `;
+    total+=item.price;
+  });
+
+  document.getElementById("total").innerText=total;
+  document.getElementById("cartCount").innerText=cart.length;
+}
+
+// Buy Now functionality
+function buyNow(name, price){
+  window.open(`checkout.html?product=${encodeURIComponent(name)}&price=${price}`, '_blank');
+}
+</script>
+
+</body>
+</html>

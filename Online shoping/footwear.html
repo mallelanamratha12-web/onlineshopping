@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Footwear Shop</title>
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#f1f3f6;
+}
+
+
+.header{
+background:#b76e79;
+color:white;
+padding:15px;
+font-size:22px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+
+
+.icons{
+display:flex;
+gap:20px;
+}
+
+.icon{
+position:relative;
+font-size:22px;
+cursor:pointer;
+}
+.icon:hover{
+transform:scale(1.2);
+}
+.main{
+display:flex;
+}
+.sidebar{
+width:260px;
+background:white;
+padding:20px;
+border-right:1px solid #ddd;
+height:100vh;
+}
+.right{
+flex:1;
+display:flex;
+flex-direction:column;
+}
+.filter{
+margin-bottom:20px;
+}
+.filter h4{
+margin:10px 0;
+}
+.filter select{
+width:100%;
+padding:8px;
+}
+.content1, .content2, .content3{
+padding:20px;
+}
+.sort{
+background:white;
+padding:15px;
+margin-bottom:20px;
+font-size:14px;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+.card{
+background:white;
+padding:10px;
+border:1px solid #ddd;
+transition:0.3s;
+}
+.card:hover{
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+.brand{
+font-weight:bold;
+margin-top:5px;
+}
+.title{
+font-size:14px;
+color:#555;
+}
+.price{
+font-weight:bold;
+}
+.old{
+text-decoration:line-through;
+color:gray;
+font-size:13px;
+margin-left:5px;
+}
+.off{
+color:green;
+font-size:13px;
+margin-left:5px;
+}
+.buy{
+display:block;              
+width:100%;
+text-align:center;
+background:#b76e79;
+color:white;
+padding:10px;
+margin-top:10px;
+text-decoration:none;
+border-radius:4px;
+box-sizing:border-box;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<div>Footwear Online Store</div>
+<div class="icons">
+<div class="icon">
+🔔
+</div>
+<div class="icon">
+🛒
+</div>
+</div>
+</div>
+<div class="main">
+<div class="sidebar">
+<h3>Filters</h3>
+<div class="filter">
+<h4>TYPE</h4>
+<select>
+<option>Shoes</option>
+<option>Sandals</option>
+<option>Sneakers</option>
+<option>Heels</option>
+</select>
+</div>
+<div class="filter">
+<h4>BRAND</h4>
+<select>
+<option>3499</option>
+<option>1499</option>
+<option>2299</option>
+</select>
+</div>
+</div>
+<div class="right">
+<div class="content1">
+<div class="sort"><b>SHOES</b></div>
+<div class="products">
+<div class="card">
+<img src="https://i.pinimg.com/originals/d2/4c/26/d24c2671ede76ad79c9124194a8a6460.jpg">
+<div class="brand">Nike</div>
+<div class="title">Air Max Shoes</div>
+<div><span class="price">₹3499</span><span class="old">₹5999</span><span class="off">42% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://images.journeys.com/images/products/1_720676_ZM_THERO.JPG">
+<div class="brand">Dude</div>
+<div class="title">Women Casual Sneakers</div>
+<div><span class="price">₹3499</span><span class="old">₹5999</span><span class="off">42% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://i5.walmartimages.com/asr/fdbb341e-4ea9-4eb4-888f-5301ef819963.37613fcc36718b29717fc8f3704a7ca5.jpeg">
+<div class="brand">Puma</div>
+<div class="title"> Women's Harper WNS Lace-Ups Flat Casual Shoes</div>
+<div><span class="price">₹3499</span><span class="old">₹5999</span><span class="off">42% off</span></div>
+<button class="buy">Buy Now</button>
+</div>
+<div class="card">
+<img src="https://tse4.mm.bing.net/th/id/OIP.yl1opQ3CQTbgGv8xvtTdMAHaHa?pid=Api&P=0&h=180">
+<div class="brand">Stella McCartney</div>
+<div class="title">S-Wave Sport Alter Sneakers</div>
+<div><span class="price">₹3499</span><span class="old">₹5999</span><span class="off">42% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+</div>
+</div>
+<div class="content2">
+<div class="sort"><b>SANDALS</b></div>
+<div class="products">
+<div class="card">
+<img src="https://ae01.alicdn.com/kf/HTB1wgs8CKySBuNjy1zdq6xPxFXa8/Sexy-Sandals-Fashion-Women-Peep-Toe-Ankle-Strap-High-Heel-Sandals-For-Party-Wedding-Stiletto-Rivet.jpg">
+<div class="brand">Red Label</div>
+<div><span class="price">₹1499</span><span class="old">₹2499</span><span class="off">40% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://media.aldoshoes.com/v3/product/okurr/270-002-043/okurr_beige_270-002-043_look-part_rc_nt_1400x1778.jpg">
+<div class="brand"> Sol Sana</div>
+<div class="title">Heel Sandals</div>
+<div><span class="price">₹1499</span><span class="old">₹2499</span><span class="off">40% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/81UaEY9aYjL._AC_SL1500_.jpg">
+<div class="brand">Guess</div>
+<div class="title">Sandals</div>
+<div><span class="price">₹1499</span><span class="old">₹2499</span><span class="off">40% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://i5.walmartimages.com/seo/Summer-Deals-Flip-Flops-for-Women-Open-Toe-Slip-On-Thong-Flat-Slides-Sandals-Summer-Casual-Women-Beach-Fashion-Slippers-Lazy-Shoes_dee700ad-407e-455b-a1c7-8c2c48cbde0d.66c28cc10884e4a7e8e79b7011b1202f.jpeg">
+<div class="brand">Tory Burch</div>
+<div class="title"> Thong Sandals</div>
+<div><span class="price">₹1499</span><span class="old">₹2499</span><span class="off">40% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+</div>
+</div>
+<div class="content3">
+<div class="sort"><b>FLATS</b></div>
+<div class="products">
+<div class="card">
+<img src="https://i.pinimg.com/originals/e1/70/65/e17065a71c6b14b42e4babccc90cf714.jpg">
+<div class="brand">Puma</div>
+<div class="title">Casual Sneakers</div>
+<div><span class="price">₹2299</span><span class="old">₹3999</span><span class="off">43% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://www.net-a-porter.com/variants/images/1647597287180363/cu/w2000_q60.jpg">
+<div class="brand">Puma</div>
+<div class="title">Casual Sneakers</div>
+<div><span class="price">₹2299</span><span class="old">₹3999</span><span class="off">43% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://i.pinimg.com/originals/28/50/c8/2850c8b54637ab90a369581e1894799f.jpg">
+<div class="brand">Puma</div>
+<div class="title">Casual Sneakers</div>
+<div><span class="price">₹2299</span><span class="old">₹3999</span><span class="off">43% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+</div>
+<div class="card">
+<img src="https://media.karousell.com/media/photos/products/2019/04/27/zara_ladies_black_shoes_1556348852_0cfdae04_progressive.jpg">
+<div class="brand">Puma</div>
+<div class="title">Casual Sneakers</div>
+<div><span class="price">₹2299</span><span class="old">₹3999</span><span class="off">43% off</span></div>
+<a href="buynow.html" class="buy">Buy Now</a>
+
+</div>
+</div>
+</div>
+<div>
+<a href="file-2.html">Continue Shopping</a>
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Western Wear Shop</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f1f3f6;
+}
+
+.header{
+background:#8e44ad;
+color:white;
+padding:15px;
+font-size:22px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.main{
+display:flex;
+}
+.sidebar{
+width:260px;
+background:white;
+padding:20px;
+border-right:1px solid #ddd;
+height:100vh;
+}
+
+.filter{
+margin-bottom:20px;
+}
+
+.filter h4{
+margin:10px 0;
+}
+
+.filter select{
+width:100%;
+padding:8px;
+}
+
+.content{
+flex:1;
+padding:20px;
+}
+
+
+.sort{
+background:white;
+padding:15px;
+margin-bottom:20px;
+font-size:14px;
+}
+
+
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+
+
+.card{
+background:white;
+padding:10px;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+.card:hover{
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.brand{
+font-weight:bold;
+margin-top:5px;
+}
+
+.title{
+font-size:14px;
+color:#555;
+}
+
+.price{
+color:#000;
+font-weight:bold;
+}
+
+.old{
+text-decoration:line-through;
+color:gray;
+font-size:13px;
+margin-left:5px;
+}
+
+.off{
+color:green;
+font-size:13px;
+margin-left:5px;
+}
+
+.buy{
+display:block;              /* makes full width */
+width:100%;
+text-align:center;
+background:#b76e79;
+color:white;
+padding:10px;
+margin-top:10px;
+text-decoration:none;
+border-radius:4px;
+box-sizing:border-box;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<div>Western Wear Online Store</div>
+
+<div>
+<span style="margin-right:15px; cursor:pointer;">🔔</span>
+<span style="cursor:pointer;">🛒</span>
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="sidebar">
+
+<h3>Filters</h3>
+
+<div class="filter">
+<select onchange="goToSection(this.value)">
+<option value="">Select Category</option>
+<option value="dress">Dresses</option>
+<option value="top">Tops</option>
+<option value="jeans">Jeans</option>
+<option value="jacket">Jackets</option>
+</select>
+</div>
+
+<div class="filter">
+<h4>SIZE</h4>
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+</div>
+
+</div>
+
+<div class="content">
+<div class="sort" id="dress">
+<b>DRESSES</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtQxrjF50fbjdsIbPTf48gHn5SP9EYV7M00w&s">
+<div class="brand">Zara</div>
+<div class="title">Women Mini Party Dress</div>
+<div>
+<span class="price">₹1299</span>
+<span class="old">₹1999</span>
+<span class="off">35% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://sheetalonlinefashion.in/cdn/shop/files/8bsnd_512.webp?v=1711608137">
+<div class="brand">H&M</div>
+<div class="title">Floral Western Dress</div>
+<div>
+<span class="price">₹1499</span>
+<span class="old">₹2299</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://img0.junaroad.com/uiproducts/21220716/zoom_0-1714378727.jpg">
+<div class="brand">H&M</div>
+<div class="title">Floral Western Dress</div>
+<div>
+<span class="price">₹1499</span>
+<span class="old">₹2299</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://www.libas.in/cdn/shop/files/58329_1main.jpg?v=1758010851&width=1080">
+<div class="brand">H&M</div>
+<div class="title">Floral Western Dress</div>
+<div>
+<span class="price">₹1499</span>
+<span class="old">₹2299</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+<div class="sort" id="top">
+<b>TOPS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://assets.ajio.com/medias/sys_master/root/20250101/5cY2/677470670f47f80c872f7cff/-473Wx593H-701001099-multi-MODEL.jpg">
+<div class="brand">Forever 21</div>
+<div class="title">Women Casual Crop Top</div>
+<div>
+<span class="price">₹799</span>
+<span class="old">₹1299</span>
+<span class="off">38% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://cpimg.tistatic.com/11087274/b/4/Women-Western-Tops..jpg">
+<div class="brand">Vero Moda</div>
+<div class="title">Solid Casual Top</div>
+<div>
+<span class="price">₹899</span>
+<span class="old">₹1499</span>
+<span class="off">40% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://sheetalonlinefashion.in/cdn/shop/products/yonkk_512.webp?v=1696335075">
+<div class="brand">Levis</div>
+<div class="title">Women Skinny Fit Jeans</div>
+<div>
+<span class="price">₹1799</span>
+<span class="old">₹2799</span>
+<span class="off">36% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://4.imimg.com/data4/RK/BO/ANDROID-47340879/product.jpeg">
+<div class="brand">Levis</div>
+<div class="title">Women Skinny Fit Jeans</div>
+<div>
+<span class="price">₹1799</span>
+<span class="old">₹2799</span>
+<span class="off">36% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+
+
+<div class="sort" id="jeans">
+<b>JEANS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/JULY/7/xsCXyEcZ_4ce3c09561364546b6e098fed84e2c00.jpg">
+<div class="brand">Levis</div>
+<div class="title">Women Skinny Fit Jeans</div>
+<div>
+<span class="price">₹1799</span>
+<span class="old">₹2799</span>
+<span class="off">36% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSc_cA9seocoEA_ZbMHO_MH0SQsQS5UYC-iQ&s">
+<div class="brand">Pepe Jeans</div>
+<div class="title">High Waist Blue Jeans</div>
+<div>
+<span class="price">₹1999</span>
+<span class="old">₹2999</span>
+<span class="off">33% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNoCDPEyakWqzlLcvQEWPMMxXtp3O8Qzr4fg&s">
+<div class="brand">Levis</div>
+<div class="title">Women Skinny Fit Jeans</div>
+<div>
+<span class="price">₹1799</span>
+<span class="old">₹2799</span>
+<span class="off">36% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://images.bewakoof.com/t320/women-s-black-washed-straight-fit-distressed-jeans-671025-1758692120-1.jpg">
+<div class="brand">Levis</div>
+<div class="title">Women Skinny Fit Jeans</div>
+<div>
+<span class="price">₹1799</span>
+<span class="old">₹2799</span>
+<span class="off">36% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+</div>
+
+<div class="sort" id="jacket">
+<b>JACKETS</b>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://www.saintg.in/cdn/shop/files/Untitled-2.5_79f9a55f-09ec-48da-be83-cd299e852cbd.jpg?v=1745314553">
+<div class="brand">Only</div>
+<div class="title">Denim Jacket</div>
+<div>
+<span class="price">₹2299</span>
+<span class="old">₹3499</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/81Kr-Y+7KZL._AC_UY1100_.jpg">
+<div class="brand">Zara</div>
+<div class="title">Women Casual Jacket</div>
+<div>
+<span class="price">₹2499</span>
+<span class="old">₹3999</span>
+<span class="off">37% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://exotix.in/wp-content/uploads/2025/03/itsedinrose-20250314-0007.jpg">
+<div class="brand">Only</div>
+<div class="title">Denim Jacket</div>
+<div>
+<span class="price">₹2299</span>
+<span class="old">₹3499</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzyUE0UbZI81SAra6-EXVoVZ4-IQA_fd4G8Q&s">
+<div class="brand">Only</div>
+<div class="title">Denim Jacket</div>
+<div>
+<span class="price">₹2299</span>
+<span class="old">₹3499</span>
+<span class="off">34% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<button class="buy">Add to cart</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+function goToSection(section){
+if(section){
+document.getElementById(section).scrollIntoView({behavior:"smooth"});
+}
+}
+</script>
+
+</body>
+</html>

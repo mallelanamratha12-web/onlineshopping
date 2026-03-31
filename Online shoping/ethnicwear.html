@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ethnic Wear Shop</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f1f3f6;
+}
+
+/* HEADER */
+
+.header{
+background:#2874f0;
+color:white;
+padding:15px;
+font-size:22px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* MAIN LAYOUT */
+
+.main{
+display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:260px;
+background:white;
+padding:20px;
+border-right:1px solid #ddd;
+height:100vh;
+}
+
+.filter{
+margin-bottom:20px;
+}
+
+.filter h4{
+margin:10px 0;
+}
+
+.filter select{
+width:100%;
+padding:8px;
+}
+
+/* CONTENT */
+.nav{
+background:#1e5fd8;
+padding:10px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+.nav a{
+color:white;
+margin:0 20px;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+}
+
+.nav a:hover{
+text-decoration:underline;
+}
+
+.content1{
+flex:1;
+padding:20px;
+}
+.content2{
+flex:1;
+padding:20px;
+}
+/* SORT BAR */
+
+.sort{
+background:white;
+padding:15px;
+margin-bottom:20px;
+font-size:14px;
+}
+
+.sort span{
+margin-right:15px;
+cursor:pointer;
+color:#2874f0;
+}
+
+/* PRODUCT GRID */
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:10px;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+.card:hover{
+box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.brand{
+font-weight:bold;
+margin-top:5px;
+}
+
+.title{
+font-size:14px;
+color:#555;
+}
+
+.price{
+color:#000;
+font-weight:bold;
+}
+
+.old{
+text-decoration:line-through;
+color:gray;
+font-size:13px;
+margin-left:5px;
+}
+
+.off{
+color:green;
+font-size:13px;
+margin-left:5px;
+}
+
+.buy{
+background:#b76e79;
+border:none;
+color:white;
+padding:8px;
+margin-top:10px;
+width:100%;
+cursor:pointer;
+}
+.buy{
+display:block;              /* makes full width */
+width:100%;
+text-align:center;
+background:#b76e79;
+color:white;
+padding:10px;
+margin-top:10px;
+text-decoration:none;
+border-radius:4px;
+box-sizing:border-box;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+
+.buy:hover{
+background:#944e5b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+<div>Ethnic Wear Online Store</div>
+
+<div>
+<span style="margin-right:15px; cursor:pointer;">🔔</span>
+<span style="cursor:pointer;">🛒</span>
+</div>
+</div>
+<div class="main">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h3>Filters</h3>
+
+<div class="filter">
+<select onchange="goToSection(this.value)">
+<option value="">Select</option>
+<option value="kurta">Kurta</option>
+<option value="saree">Saree</option>
+<option value="lehenga">Lehenga</option>
+<option value="salwar">Salwar Suit</option>
+</select>
+</div>
+
+<div class="filter">
+<h4>SIZE</h4>
+<select>
+<option>S</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+</select>
+</div>
+
+</div>
+
+<div class="content1">
+<div class="sort" id="kurta">
+<b>KURTAS</b>
+</div>
+<div class="products">
+<div class="card">
+<img src="https://media.landmarkshops.in/cdn-cgi/image/h=730,w=540,q=85,fit=cover/lifestyle/1000015246522-Pink-Pink-1000015246522_04-2100.jpg">
+<div class="brand">Surhi</div>
+<div class="title">Women Printed Cotton Kurta</div>
+<div>
+<span class="price">₹213</span>
+<span class="old">₹399</span>
+<span class="off">80% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzmiC-YC0Zxrv0UZHgLnrqVfa57zCLzO-Sdg&s">
+<div class="brand">GoSriKi</div>
+<div class="title">Women Printed Viscose Kurta</div>
+
+<div>
+<span class="price">₹266</span>
+<span class="old">₹399</span>
+<span class="off">86% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61RqjgzMl+L._AC_UY1100_.jpg">
+<div class="brand">Anouk</div>
+<div class="title">Women Embroidered Kurta</div>
+
+<div>
+<span class="price">₹356</span>
+<span class="old">₹599</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://imagescdn.jaypore.com/img/app/product/3/39829166-16506882.jpg?w=500&auto=format">
+<div class="brand">Libas</div>
+<div class="title">Women kurta with colourful dupatta</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹499</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/24211652/2024/12/28/5600c1af-313c-4ebe-99b8-1edf9bc80fa51735396581913-AURELIA-Geometric-Printed-Band-Collar-Straight-Kurta-with-Tr-1.jpg">
+<div class="brand">Wawlooks</div>
+<div class="title">Floral embroidered
+Round neck</div>
+<div>
+<span class="price">₹219</span>
+<span class="old">₹299</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0303/4244/7203/files/M210007_6.jpg?v=1765625673&width=500">
+<div class="brand">Kalini</div>
+<div class="title">Floral straight Kurta</div>
+
+<div>
+<span class="price">₹222</span>
+<span class="old">₹399</span>
+<span class="off">62% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://varijaipur.com/cdn/shop/files/291A0200.jpg?v=1773311744&width=700">
+<div class="brand">Sangria</div>
+<div class="title">Women Embroidered Kurta</div>
+
+<div>
+<span class="price">₹365</span>
+<span class="old">₹499</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5nvj7G4a6G9vtbdZgvhZpuLCK4Chit-vzFw&s">
+<div class="brand">Varanga</div>
+<div class="title">Pure cotton straight </div>
+<div>
+<span class="price">₹323</span>
+<span class="old">₹399</span>
+<span class="off">62% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+</div>
+<div class="content2">
+<div class="sort" id="saree">
+<b>SAREES</b>
+</div>
+<div class="products">
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaV-X7lMa2CCLh_MjXdHqVpQ20_l6naYnpwA&s">
+<div class="brand"> VAIRAGEE </div>
+<div class="title">Women's Jari Square Shape Embroidery Sequence Work Saree</div>
+
+<div>
+<span class="price">₹999</span>
+<span class="old">₹1199</span>
+<span class="off">80% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+<div class="card">
+<img src="https://www.southindiaeshop.com/cdn/shop/files/sa-zi-h13951944-grli-fl-1-6870cf997b9fb_56c9dd63-d1e1-46b7-a9c1-70cc20e6f80c.webp?v=1752225805&width=250">
+<div class="brand">ANNECA </div>
+<div class="title">Women's Embellished Border Two Tone Saree</div>
+
+<div>
+<span class="price">₹1999</span>
+<span class="old">₹2999</span>
+<span class="off">86% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0752/6934/1488/files/kanchi_soft_silk_sarees.jpg?v=1759838005">
+<div class="brand">Mohey </div>
+<div class="title">Embroidered Bollywood Saree</div>
+
+<div>
+<span class="price">₹573</span>
+<span class="old">₹1999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://pictures.kartmax.in/live/inside/800x800/sites/9s145MyZrWdIAwpU0JYS/product-images/light_pink_silk_embroidered_elegant_saree_1767778419_SA_465.jpg">
+<div class="brand">MIRCHI</div>
+<div class="title">Women's Floral Printed Saree
+</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://www.karagiri.com/cdn/shop/files/BSDYN5-1006_1.jpg?v=1754295343">
+<div class="brand">C J </div>
+<div class="title"> Women's Pure Soft Silk Saree</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://5.imimg.com/data5/SELLER/Default/2024/11/465512202/XD/HE/AK/210617894/pure-soft-silk-sarees-500x500.jpg">
+<div class="brand">Koskii</div>
+<div class="title"> Green Soft Silk Saree</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://ragthm.com/cdn/shop/files/photo_2024-05-23_11-39-16.jpg?v=1721280935">
+<div class="brand">MOHEY</div>
+<div class="title"> Women's Printed Embroidered Saree</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://www.karagiri.com/cdn/shop/files/KIMORA-sindhuri-sakhi_208-1.jpg?v=1698410133">
+<div class="brand">Libas</div>
+<div class="title">Women's Embellished Silk Blend Saree</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+</div>
+<div class="content2">
+<div class="sort" id="lehenga">
+<b>LEHANGAS</b>
+</div>
+<div class="products">
+<div class="card">
+<img src="https://tapee.in/cdn/shop/files/GeorgetteLucknowiSequenceWorkRosyBrownLehengaCholi.png?v=1694674225&width=3840">
+<div class="brand">JIHU CULTURE</div>
+<div class="title"> Georgette Sequence Lucknowi </div>
+
+<div>
+<span class="price">₹213</span>
+<span class="old">₹1099</span>
+<span class="off">80% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+<div class="card">
+<img src="https://clothsvilla.com/cdn/shop/files/parrot-green-pink-designer-bridal-lehenga-set_2.jpg">
+<div class="brand">PURVAJA</div>
+<div class="title">Embellished Sequinned Lehenga & Unstitched Blouse with Dupatta</div>
+
+<div>
+<span class="price">₹266</span>
+<span class="old">₹1999</span>
+<span class="off">86% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+
+<div class="card">
+<img src="https://www.shauryasanadhya.com/cdn/shop/products/DSC4420_1400x.jpg?v=1745482543">
+<div class="brand">Fabcartz </div>
+<div class="title">Woven Design Semi-Stitched Lehenga & Unstitched Blouse with Dupatta</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7yeXoBILJhGAL1gsjKF90rXGSgDKj0C_2bA&s">
+<div class="brand">MADHURAM</div>
+<div class="title"> Embroidered Ready to Wear Lehenga & Choli with Jacket</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://www.torani.in/cdn/shop/files/WhatsApp_Image_2025-10-03_at_9.59.45_AM_1.jpg?v=1770726051&width=1100">
+<div class="brand">JIHU</div>
+<div class="title"> Culture Women's Organza Lehenga Choli Set</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Q3ruSCDSZrwsAOArSOJdt2wF1GfKbeKLRQ&s">
+<div class="brand">Biba </div>
+<div class="title">Women's Printed Stitched Lehenga Choli</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://kavyastyleplus.com/cdn/shop/products/Kelaya_20Vol_205_20New_20Narayani_20Fashion_20House_20Lehenga_20Choli_20_2820_29.jpg?v=1707560015&width=1445">
+<div class="brand">LooknBook</div>
+<div class="title">Women's Lehenga Choli</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://cdn.sapnaaz.com/uploads/2025/05/07182108/PC505-7.webp">
+<div class="brand">Odette </div>
+<div class="title">Women's Graceful Semi Stitched Lehenga</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+</div>
+<div class="content2">
+<div class="sort" id="salwar">
+<b>SALWAR SUIT</b>
+</div>
+<div class="products">
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71UhoRW9SUL._AC_UY1100_.jpg">
+<div class="brand">ANAGH </div>
+<div class="title">Chikankari Embroidered 3 Piece Suit Set</div>
+
+<div>
+<span class="price">₹213</span>
+<span class="old">₹1099</span>
+<span class="off">80% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+<div class="card">
+<img src="https://medias.utsavfashion.com/media/catalog/product/cache/1/image/500x/040ec09b1e35df139433887a97daa66f/e/m/embroidered-art-silk-punjabi-suit-in-light-green-v1-kgzt5187.jpg">
+<div class="brand">Indo Era</div>
+<div class="title"> Embroidered Straight Kurta Salwar Dupattaa</div>
+
+<div>
+<span class="price">₹266</span>
+<span class="old">₹1999</span>
+<span class="off">86% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+
+
+<div class="card">
+<img src="https://www.lashkaraa.in/cdn/shop/files/Royal_Blue_Embroidered_Satin_Punjabi_Suit.jpg?v=1734339466&width=2048">
+<div class="brand">Soch </div>
+<div class="title">Women's Stone Embellished Suit Set</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://pub-95ccf2d427eb4955a7de1c41d3fa57dd.r2.dev/blog-g3fashion-com/2022/03/printed_georgette_dhoti_suit_in_rust_orange_for_party_events_16384208815019_as2264162_1-768x1024.jpg">
+<div class="brand">Pistaa</div>
+<div class="title">Women's Striped Straight Salwar Suit Set</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://www.anantexports.in/cdn/shop/products/WhatsAppImage2022-09-16at1.34.03PM.jpg?v=1663334473&width=960">
+<div class="brand">Anouk </div>
+<div class="title">Women's Floral Embroidered Kurta Farshi Salwar Dupatta</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://cdn.sareeka.com/image/cache/data2025/peach-silk-embroidered-work-punjabi-salwar-suit-318434-1000x1375.jpg">
+<div class="brand">Ishin</div>
+<div class="title">Women's Cotton Salwar Suit Set</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhwe5_UyBZJ4Byv1oKN8UEzoIH87lXJ9PdVA&s">
+<div class="brand">RUDRAPRAYAG </div>
+<div class="title">Georgette Embroidered Salwar Suit For Women</div>
+
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+<div class="card">
+<img src="https://pictures.kartmax.in/cover/live/300x400/quality=6/sites/9s145MyZrWdIAwpU0JYS/product-images/peach_georgette_palazzo_suit_with_bead_and_sequin_work_17497922695779.jpg">
+<div class="brand">Fabindia </div>
+<div class="title">Cotton Salwar</div>
+<div>
+<span class="price">₹373</span>
+<span class="old">₹999</span>
+<span class="off">62% off</span>
+</div>
+<a href="buynow.html" class="buy">Buy Now</a>
+<a href="addtocard.html" class="buy">Add to cart</a>
+</div>
+</div>
+<script>
+function goToSection(section){
+if(section){
+document.getElementById(section).scrollIntoView({behavior:"smooth"});
+}
+}
+</script>
+</body>
+</html>
